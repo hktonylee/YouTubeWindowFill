@@ -66,6 +66,16 @@ Run the test suite with Node:
 node --test tests/*.test.mjs
 ```
 
+## Packaging
+
+Create a distributable extension zip with:
+
+```bash
+make package
+```
+
+This writes `dist/youtube-window-fill-<version>.zip` using the version from `manifest.json`.
+
 Current automated coverage checks:
 
 - manifest icon wiring
