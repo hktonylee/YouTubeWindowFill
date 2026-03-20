@@ -1,5 +1,9 @@
 # YouTube Window Fill
 
+<p align="center">
+  <img src="assets/icon.png" alt="YouTube Window Fill icon" width="128">
+</p>
+
 Chrome extension that adds a YouTube player control for filling the browser window with the video without entering browser or OS fullscreen.
 
 ## What It Does
