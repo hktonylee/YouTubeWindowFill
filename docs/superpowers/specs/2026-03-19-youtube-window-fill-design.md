@@ -7,6 +7,7 @@ Create a Chrome extension that adds a YouTube player control button similar to t
 ## In Scope
 
 - Manifest V3 Chrome extension
+- Bundled extension icon asset used consistently across Chrome surfaces and the injected player control
 - Runs on YouTube watch pages
 - Adds a button near YouTube's fullscreen control
 - Expands the player to fill the browser viewport
@@ -44,6 +45,7 @@ The stylesheet will:
 ### `manifest.json`
 
 - Declares MV3 extension metadata
+- Declares packaged extension icons
 - Injects `content.js` and `content.css` on `https://www.youtube.com/*`
 
 ### `content.js`
@@ -52,6 +54,7 @@ Responsibilities:
 
 - Discover the active player controls
 - Insert and maintain the custom control button
+- Resolve the packaged icon asset for the injected button
 - Toggle active/inactive state
 - Apply accessibility labels and pressed state
 - Exit custom mode on `Escape`
@@ -90,6 +93,7 @@ Responsibilities:
 4. YouTube header, sidebar, comments, and related surrounding UI are hidden while active.
 5. Clicking the button again or pressing `Escape` restores the page.
 6. The button survives YouTube client-side navigation between videos.
+7. The same packaged icon is used for Chrome extension icon surfaces and the injected player button.
 
 ## Testing Strategy
 

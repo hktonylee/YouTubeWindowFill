@@ -1,21 +1,27 @@
 (function () {
   const ACTIVE_CLASS = "ytmf-window-fill-active";
   const BUTTON_CLASS = "ytmf-window-fill-button";
+  const BUTTON_ICON_CLASS = "ytmf-window-fill-button-icon";
   const BUTTON_SELECTOR = `.${BUTTON_CLASS}`;
+  const BUTTON_ICON_PATH = "assets/icon.png";
   const WATCH_PAGE_PATH = "/watch";
 
   let currentUrl = window.location.href;
   let state = { active: false };
   let controlsObserver = null;
 
-  const iconMarkup = `
-    <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
-      <path fill="currentColor" d="M10,10h6v2h-4v4h-2V10z M20,10h6v6h-2v-4h-4V10z M10,20h2v4h4v2h-6V20z M24,20h2v6h-6v-2h4V20z"></path>
-    </svg>
-  `;
-
   function isWatchPage() {
     return window.location.pathname === WATCH_PAGE_PATH;
+  }
+
+  function createButtonIcon() {
+    const image = document.createElement("img");
+    image.className = BUTTON_ICON_CLASS;
+    image.src = chrome.runtime.getURL(BUTTON_ICON_PATH);
+    image.alt = "";
+    image.decoding = "async";
+    image.setAttribute("aria-hidden", "true");
+    return image;
   }
 
   function getButtonPresentation(nextState) {
@@ -73,7 +79,7 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = `ytp-button ${BUTTON_CLASS}`;
-    button.innerHTML = iconMarkup;
+    button.appendChild(createButtonIcon());
     button.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();

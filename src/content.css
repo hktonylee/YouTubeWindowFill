@@ -10,10 +10,11 @@ body.ytmf-window-fill-active {
   justify-content: center !important;
 }
 
-.ytmf-window-fill-button svg {
-  width: 24px;
-  height: 24px;
+.ytmf-window-fill-button-icon {
+  width: 20px;
+  height: 20px;
   display: block;
+  object-fit: contain;
 }
 
 .ytmf-window-fill-button.is-active {

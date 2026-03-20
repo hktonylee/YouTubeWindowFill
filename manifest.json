@@ -3,6 +3,12 @@
   "name": "YouTube Window Fill",
   "version": "1.0.0",
   "description": "Adds a YouTube player button that expands the video to fill the browser window without entering fullscreen.",
+  "icons": {
+    "16": "assets/icon.png",
+    "32": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
   "content_scripts": [
     {
       "matches": [
