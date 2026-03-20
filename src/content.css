@@ -10,11 +10,10 @@ body.ytmf-window-fill-active {
   justify-content: center !important;
 }
 
-.ytmf-window-fill-button-icon {
-  width: 20px;
-  height: 20px;
+.ytmf-window-fill-button svg {
+  width: 24px;
+  height: 24px;
   display: block;
-  object-fit: contain;
 }
 
 .ytmf-window-fill-button.is-active {
@@ -76,10 +75,23 @@ html.ytmf-window-fill-active #movie_player {
 }
 
 html.ytmf-window-fill-active .html5-video-player,
-html.ytmf-window-fill-active .html5-video-container,
-html.ytmf-window-fill-active video {
+html.ytmf-window-fill-active .html5-video-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
   width: 100% !important;
   height: 100% !important;
   max-width: none !important;
   max-height: none !important;
+}
+
+html.ytmf-window-fill-active video {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
 }
