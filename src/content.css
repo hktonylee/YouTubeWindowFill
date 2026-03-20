@@ -1,0 +1,84 @@
+html.ytmf-window-fill-active,
+body.ytmf-window-fill-active {
+  overflow: hidden !important;
+  background: #000 !important;
+}
+
+.ytmf-window-fill-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.ytmf-window-fill-button svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.ytmf-window-fill-button.is-active {
+  color: #fff;
+}
+
+html.ytmf-window-fill-active ytd-masthead,
+html.ytmf-window-fill-active tp-yt-app-drawer,
+html.ytmf-window-fill-active ytd-mini-guide-renderer,
+html.ytmf-window-fill-active #guide,
+html.ytmf-window-fill-active #secondary,
+html.ytmf-window-fill-active #secondary-inner,
+html.ytmf-window-fill-active #below,
+html.ytmf-window-fill-active #comments,
+html.ytmf-window-fill-active #related,
+html.ytmf-window-fill-active #chat,
+html.ytmf-window-fill-active #panels,
+html.ytmf-window-fill-active #playlist,
+html.ytmf-window-fill-active #clarify-box,
+html.ytmf-window-fill-active ytd-merch-shelf-renderer {
+  display: none !important;
+}
+
+html.ytmf-window-fill-active ytd-watch-flexy,
+html.ytmf-window-fill-active ytd-app,
+html.ytmf-window-fill-active #page-manager,
+html.ytmf-window-fill-active #columns,
+html.ytmf-window-fill-active #primary,
+html.ytmf-window-fill-active #primary-inner {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+}
+
+html.ytmf-window-fill-active ytd-watch-flexy {
+  background: #000 !important;
+}
+
+html.ytmf-window-fill-active #full-bleed-container,
+html.ytmf-window-fill-active #player-full-bleed-container,
+html.ytmf-window-fill-active #player-container-outer,
+html.ytmf-window-fill-active #player-container-inner,
+html.ytmf-window-fill-active #player-container,
+html.ytmf-window-fill-active #player,
+html.ytmf-window-fill-active #ytd-player,
+html.ytmf-window-fill-active #movie_player {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #000 !important;
+  z-index: 2147483646 !important;
+}
+
+html.ytmf-window-fill-active .html5-video-player,
+html.ytmf-window-fill-active .html5-video-container,
+html.ytmf-window-fill-active video {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+}
